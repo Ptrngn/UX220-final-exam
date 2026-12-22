@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Post action attribute</title>
+</head>
+<body>
+  <header>
+    <h1>Post action attribute</h1>
+  </header>
+
+  <main>
+    <section>
+      <h2>http://localhost:3002/send/</h2>
+      <p>This form will <strong>not</strong> work on GitHub Pages for two reasons. First, <code>localhost</code> always points to the visitor's own computer rather than a public server, so unless the user is running a local backend on port 3002, the request fails. Second, GitHub Pages is served over HTTPS, so browsers block submitting a form to an insecure <code>http://</code> URL as mixed content.</p>
+    </section>
+
+    <section>
+      <h2>https://dry-bayou-18746.herokuapp.com/send/</h2>
+      <p>This form <strong>will</strong> work on GitHub Pages because it points to a publicly accessible server over HTTPS. Even though GitHub Pages only hosts static files and cannot process POST requests itself, the form sends the data directly to the external Heroku server, which handles the request and matches the HTTPS security protocol.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 UX220 Final</p>
+  </footer>
+</body>
+</html>
